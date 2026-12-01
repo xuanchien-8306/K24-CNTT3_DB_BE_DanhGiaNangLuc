@@ -1,17 +1,16 @@
 package vn.rikkei.cinemabox.booking;
 
-import jakarta.validation.Valid;
-import org.springframework.http.HttpStatus;
-import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import jakarta.validation.constraints.Max;
+import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
 
-public class BookingRequest {
-    private Long id;
-    private String customerName;
-    private String movieTitle;
-    private String startTime;
-    private Integer quantity;
-    private Long totalAmount;
-    private String status;
+public record BookingRequest(
+        @NotNull(message = "customerId là bắt buộc")
+        Long customerId,
+        @NotNull(message = "showtimeId là bắt buộc")
+        Long showtimeId,
+        @NotNull(message = "quantity là bắt buộc")
+        @Min(value = 1, message = "Số vé tối thiểu là 1")
+        @Max(value = 8, message = "Số vé tối đa là 8")
+        Integer quantity) {
 }

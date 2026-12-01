@@ -27,6 +27,6 @@ Ghi chú (nếu có):
 
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 |---|---|---|---|
-| 1 |  |  |  |
+| 1 | Kiểm tra và sửa các mục Pha 1 còn thiếu | Chỉ ra cột SQL sai tên, các truy vấn còn trống và lỗi biên dịch/API ở booking, khách hàng, DTO và xử lý validation | Giữ các sửa đổi phù hợp với schema/đề; bổ sung kiểm thử API và giữ nguyên test mẫu |
 | 2 |  |  |  |
 | 3 |  |  |  |

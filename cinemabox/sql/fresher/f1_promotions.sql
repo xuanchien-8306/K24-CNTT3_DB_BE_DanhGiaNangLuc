@@ -7,5 +7,5 @@ create table promotions (
     valid_from DATE NOT NULL,
     valid_to DATE NOT NULL CHECK (valid_to >= valid_from),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (movie_id) REFERENCES movies(movie_id)
+    FOREIGN KEY (movie_id) REFERENCES movies(id)
 );

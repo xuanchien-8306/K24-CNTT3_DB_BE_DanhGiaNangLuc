@@ -24,7 +24,7 @@ public class CustomerService {
         customer.setFullName(request.fullName());
         customer.setEmail(request.email());
         customer.setPhone(request.phone());
-        customer.setMemberLevel(request.memberLevel() != null ? request.memberLevel() : "STANDARD");
+        customer.setMemberLevel(request.memberLevel() == null ? "STANDARD" : request.memberLevel());
 
         Customer savedCustomer = customerRepository.save(customer);
         return new CustomerResponse(
